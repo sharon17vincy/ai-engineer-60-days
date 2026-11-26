@@ -1,0 +1,5 @@
+Artificial intelligence is changing how we build software. An AI engineer builds products on top of large language models. Large language models read text, understand context, and generate answers.
+
+Good AI products need good data, clear prompts, and careful testing. Retrieval helps models answer questions using your own documents. Agents let models use tools to complete tasks step by step.
+
+Mobile developers can add AI features to their apps. A Flutter app can call a Python backend, and the backend can call a language model. Learning Python is the first step for every AI engineer.
